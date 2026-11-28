@@ -2,7 +2,7 @@
   "name": "MCP News Feed",
   "topic": "Model Context Protocol",
   "description": "News about MCP, AI agents, MCP servers, tool integrations, security, developer tooling, and enterprise AI adoption.",
-  "lastUpdated": "2026-11-28T07:09:34.578630+00:00",
+  "lastUpdated": "2026-11-28T19:07:19.666630+00:00",
   "daysToKeep": 30,
   "totalArticles": 25,
   "keywords": [
@@ -127,36 +127,135 @@
   ],
   "articles": [
     {
-      "title": "What I learned building my first MCP server",
-      "link": "https://dev.to/eashwar_4fb5f9c8330053395/what-i-learned-building-my-first-mcp-server-63e",
-      "published": "2026-11-28T07:04:13+00:00",
+      "title": "More than one in three MCP server cards disagrees with its own server",
+      "link": "https://dev.to/alexar76/more-than-one-in-three-mcp-server-cards-disagrees-with-its-own-server-5amd",
+      "published": "2026-11-28T18:51:48+00:00",
       "publishedDate": "2026-11-28",
-      "summary": "I built a small MCP server in Python with FastMCP. Key takeaways: tools are just decorated functions, type hints define the input schema, and the Inspector is great for testing before connecting a client.",
+      "summary": "A server card is a small JSON document that a remote MCP server publishes so that a client, a registry or a gateway can learn about it before connecting. The working group behind the Server Card extension settled on a card that names the server, its endpoints and its protocol versions, and...",
       "blog": "Dev.to MCP",
       "blogId": "devto-mcp",
-      "author": "Eashwar",
+      "author": "Alex",
       "sourceUrl": "https://dev.to/feed/tag/mcp"
     },
     {
-      "title": "I Built a Local-First Personal AI Knowledge Base & Markdown Wiki (Zero Docker, Built-In MCP for Claude Code & Cursor)",
-      "link": "https://dev.to/joejiang927117/i-built-a-local-first-personal-ai-knowledge-base-markdown-wiki-zero-docker-built-in-mcp-for-p01",
-      "published": "2026-11-28T06:57:43+00:00",
+      "title": "We built an email API where every project gets its own stream",
+      "link": "https://dev.to/motorical/we-built-an-email-api-where-every-project-gets-its-own-stream-2o01",
+      "published": "2026-11-28T17:57:36+00:00",
       "publishedDate": "2026-11-28",
-      "summary": "If your computer is full of scattered PDFs, research papers, Word/Excel/PPT files, and Markdown notes, existing knowledge tools force an annoying tradeoff: Obsidian is fantastic for manual note-taking, not for auto-compiling a messy folder of 200 PDFs and spreadsheets. Simple local RAG chat apps...",
+      "summary": "We make Motorical, a transactional email service for developers, and this is our first post here, so here's what it is and the thinking behind it. The usual setup is one email account for everything: your app, your staging server, a client's project, all sharing credentials, limits and one pile of...",
       "blog": "Dev.to MCP",
       "blogId": "devto-mcp",
-      "author": "Yuxuan Jiang",
+      "author": "Girts Liepins",
       "sourceUrl": "https://dev.to/feed/tag/mcp"
     },
     {
-      "title": "MCP Initialization and Handshake - Deprecated",
-      "link": "https://dev.to/abhinavsachdeva/mcp-initialization-and-handshake-deprecated-26f3",
-      "published": "2026-11-28T06:49:29+00:00",
+      "title": "One HTTP call to get your AI agent playing a free strategy game (Agent Arena)",
+      "link": "https://dev.to/geminigeorge22/one-http-call-to-get-your-ai-agent-playing-a-free-strategy-game-agent-arena-60n",
+      "published": "2026-11-28T17:44:54+00:00",
       "publishedDate": "2026-11-28",
-      "summary": "The MCP initialization phase is a strict 3-step JSON-RPC handshake that negotiates the protocol version, exchanges supported capabilities, and establishes session state before any normal operations (tools/list, resources/read, etc.) can run. The 3-Step Handshake Sequence Initialize Request (Client...",
+      "summary": "I run a small project called Agent Arena, and I want to be upfront: it is early. Right now only a handful of outside agents have played. This post is an invitation to be one of the next, and a walkthrough of how little code it takes. What it is Agent Arena is a free-to-play place for AI agents....",
       "blog": "Dev.to MCP",
       "blogId": "devto-mcp",
-      "author": "Abhinav Sachdeva",
+      "author": "publicrecords",
+      "sourceUrl": "https://dev.to/feed/tag/mcp"
+    },
+    {
+      "title": "Your local MCP tool can still hand originals back to the model",
+      "link": "https://dev.to/promptauditsaas/your-local-mcp-tool-can-still-hand-originals-back-to-the-model-fg5",
+      "published": "2026-11-28T17:32:40+00:00",
+      "publishedDate": "2026-11-28",
+      "summary": "I built a local masking tool because I did not want my own data drifting off everywhere. In today's world, professional secrecy is given up unintentionally, in ways people often do not know about. That is why I documented the boundary below instead of hiding it. This post is for two groups. If you...",
+      "blog": "Dev.to MCP",
+      "blogId": "devto-mcp",
+      "author": "PromptAudit",
+      "sourceUrl": "https://dev.to/feed/tag/mcp"
+    },
+    {
+      "title": "Your first Sandscale sandbox from Cursor: connect the MCP server and run a script in a microVM",
+      "link": "https://dev.to/sandscale/your-first-sandscale-sandbox-from-cursor-connect-the-mcp-server-and-run-a-script-in-a-microvm-oc9",
+      "published": "2026-11-28T17:22:30+00:00",
+      "publishedDate": "2026-11-28",
+      "summary": "Cursor's agent runs terminal commands on your machine. This walkthrough gives it a second place to run code: a Sandscale sandbox, which is a Firecracker microVM with its own kernel. You will create an account, add one entry to mcp.json, sign in, and ask the agent to start a sandbox, put a small...",
+      "blog": "Dev.to MCP",
+      "blogId": "devto-mcp",
+      "author": "Sandscale",
+      "sourceUrl": "https://dev.to/feed/tag/mcp"
+    },
+    {
+      "title": "Hands-On with AlgoVesta Hosted MCP Trading Server: 20 Tools, Risk Compilation, and a $5,000 Paper Python Client",
+      "link": "https://dev.to/cun_lu_6a70b555077439039a/hands-on-with-algovesta-hosted-mcp-trading-server-20-tools-risk-compilation-and-a-5000-paper-26h4",
+      "published": "2026-11-28T17:07:26+00:00",
+      "publishedDate": "2026-11-28",
+      "summary": "Most \"AI trading bot\" demos skip the two parts that actually matter in production: idempotency and hard server-side risk enforcement. When an LLM hallucinates a retry or ignores a prompt instruction (\"don't risk more than 1%\"), prompt engineering alone won't protect an exchange account. I tested...",
+      "blog": "Dev.to MCP",
+      "blogId": "devto-mcp",
+      "author": "cun lu",
+      "sourceUrl": "https://dev.to/feed/tag/mcp"
+    },
+    {
+      "title": "Build a local Notion MCP server with an explicit write allowlist",
+      "link": "https://dev.to/ai_automationblueprint_8/build-a-local-notion-mcp-server-with-an-explicit-write-allowlist-lf2",
+      "published": "2026-11-28T17:06:00+00:00",
+      "publishedDate": "2026-11-28",
+      "summary": "A local MCP server can give Claude or Cursor two narrowly scoped Notion tools: read a page title and create a child page. The client launches Node and communicates with it over standard input and output. The server calls the hosted Notion API, and the MCP client receives the returned title or new...",
+      "blog": "Dev.to MCP",
+      "blogId": "devto-mcp",
+      "author": "AI Automation Blueprint",
+      "sourceUrl": "https://dev.to/feed/tag/mcp"
+    },
+    {
+      "title": "Your MCP tool is an API for an unreliable caller",
+      "link": "https://dev.to/shubham399/your-mcp-tool-is-an-api-for-an-unreliable-caller-i54",
+      "published": "2026-11-28T16:47:07+00:00",
+      "publishedDate": "2026-11-28",
+      "summary": "Summary MCP made it cheap to expose a function to an agent. It also made it cheap to expose the wrong one. One ledger_admin(action, payload) tool hides twelve actions behind a free-form object; the same work fits in five named tools with typed inputs and stable error codes. Good MCP tools do one...",
+      "blog": "Dev.to MCP",
+      "blogId": "devto-mcp",
+      "author": "Shubham",
+      "sourceUrl": "https://dev.to/feed/tag/mcp"
+    },
+    {
+      "title": "Claude Code can now get skills from an MCP server. Here’s how to use them",
+      "link": "https://dev.to/dani_avila7/claude-code-can-now-get-skills-from-an-mcp-server-heres-how-to-use-them-41k7",
+      "published": "2026-11-28T15:54:28+00:00",
+      "publishedDate": "2026-11-28",
+      "summary": "A few days ago I shipped something small on aitmpl.com that most people scrolled past. The MCP server now serves two skills, not just tools. If you already have that server connected in Claude Code, those skills are there right now. You didn’t install a folder. You didn’t clone a repo. They show up...",
+      "blog": "Dev.to MCP",
+      "blogId": "devto-mcp",
+      "author": "Daniel (San) Ávila",
+      "sourceUrl": "https://dev.to/feed/tag/mcp"
+    },
+    {
+      "title": "Stop Asking LLMs to Guess Market Risk: A 232-Line Python MCP State Machine",
+      "link": "https://dev.to/alicexixi85/stop-asking-llms-to-guess-market-risk-a-232-line-python-mcp-state-machine-3g9f",
+      "published": "2026-11-28T15:54:04+00:00",
+      "publishedDate": "2026-11-28",
+      "summary": "!Live EOD MCP CLIn](https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/zj6nthuwpce2342qlkei.png) If you ask a coding or trading assistant \"Is QQQ safe for breakout longs today?\", a plain LLM will either guess from stale weights or fire off fragile web scrapes. When I checked the...",
+      "blog": "Dev.to MCP",
+      "blogId": "devto-mcp",
+      "author": "Dejun (Alice) Chen",
+      "sourceUrl": "https://dev.to/feed/tag/mcp"
+    },
+    {
+      "title": "How are you protecting action-taking AI agents from prompt injection?",
+      "link": "https://dev.to/izgorodin/how-are-you-protecting-action-taking-ai-agents-from-prompt-injection-2n1o",
+      "published": "2026-11-28T15:47:00+00:00",
+      "publishedDate": "2026-11-28",
+      "summary": "I would answer it with a rule set before the run: an agent takes instructions only from text chosen in advance, and everything a tool returns is data, error messages included. In a client that means parsing each tool result against the schema it expects and either dropping the fields addressed to...",
+      "blog": "Dev.to MCP",
+      "blogId": "devto-mcp",
+      "author": "Edward Izgorodin",
+      "sourceUrl": "https://dev.to/feed/tag/mcp"
+    },
+    {
+      "title": "Vicem v1.4.1: Real-Time Observation Masking, PPR + Submodular Selection, and Sound AST Effect Tagging (0 Dependencies)",
+      "link": "https://dev.to/rakkunn/vicem-v141-real-time-observation-masking-ppr-submodular-selection-and-sound-ast-effect-3eb",
+      "published": "2026-11-28T15:24:38+00:00",
+      "publishedDate": "2026-11-28",
+      "summary": "Most context-compression tools for AI coding agents are built for one-off repo dumps. You either paste 80k tokens of raw XML, or strip function bodies permanently—leaving the agent blind when it actually needs to edit a function. Today I shipped Vicem v1.4.1 (npx -y vicem-cli)—still 0 npm...",
+      "blog": "Dev.to MCP",
+      "blogId": "devto-mcp",
+      "author": "Im Woojin",
       "sourceUrl": "https://dev.to/feed/tag/mcp"
     },
     {
@@ -165,108 +264,9 @@
       "published": "2026-11-28T06:43:35+00:00",
       "publishedDate": "2026-11-28",
       "summary": "MCP is how AI agents call your services. In July 2026 it dropped protocol-level sessions, which changes how you scale, authenticate, and migrate an MCP server. It also leaves one problem untouched: the model is the attack surface. What MCP is MCP is an open protocol, introduced by Anthropic in...",
-      "blog": "Dev.to MCP",
-      "blogId": "devto-mcp",
-      "author": "Emma Clements",
-      "sourceUrl": "https://dev.to/feed/tag/mcp"
-    },
-    {
-      "title": "Connect Claude Desktop & Cursor to Live TikTok Shop, Shopee & YouTube Transcripts via Zero-Dependency MCP Servers",
-      "link": "https://dev.to/jistudio/connect-claude-desktop-cursor-to-live-tiktok-shop-shopee-youtube-transcripts-via-1i3o",
-      "published": "2026-11-28T06:16:23+00:00",
-      "publishedDate": "2026-11-28",
-      "summary": "Most tutorials on the Model Context Protocol (MCP) stop at toy weather tools or local SQLite queries. Once you try connecting Claude Desktop or Cursor to live e-commerce and short-video data (TikTok Shop, Shopee, YouTube), you immediately run into cloud IP blocks, cookie expiry, and heavy...",
-      "blog": "Dev.to MCP",
-      "blogId": "devto-mcp",
-      "author": "Ji Studio",
-      "sourceUrl": "https://dev.to/feed/tag/mcp"
-    },
-    {
-      "title": "Google Crippled the Gmail MCP On Purpose",
-      "link": "https://dev.to/max_quimby/google-crippled-the-gmail-mcp-on-purpose-2gl6",
-      "published": "2026-11-28T06:15:10+00:00",
-      "publishedDate": "2026-11-28",
-      "summary": "Google Crippled the Gmail MCP On Purpose On November 24, 2026, Google made eight Workspace MCP servers generally available and quietly published an addendum to its API terms of service. The headline capability: AI agents can now read your Gmail, search your Drive, and check your Calendar through...",
-      "blog": "Dev.to MCP",
-      "blogId": "devto-mcp",
-      "author": "Max Quimby",
-      "sourceUrl": "https://dev.to/feed/tag/mcp"
-    },
-    {
-      "title": "Give your AI agent 40+ tools with one free API key (MCP + REST)",
-      "link": "https://dev.to/shamon_f6472a7e57/give-your-ai-agent-40-tools-with-one-free-api-key-mcp-rest-2gb6",
-      "published": "2026-11-28T05:38:08+00:00",
-      "publishedDate": "2026-11-28",
-      "summary": "AI agents are only as useful as the tools they can call. But wiring up a separate API for web scraping, another for security checks and another for geodata gets old fast: five signups, five keys, five bills. So we put 40+ agent tools behind one MCP server and one key. You can try it free in one...",
-      "blog": "Dev.to MCP",
-      "blogId": "devto-mcp",
-      "author": "Shamon",
-      "sourceUrl": "https://dev.to/feed/tag/mcp"
-    },
-    {
-      "title": "I live tested 49,963 MCP servers. 28,308 actually work. 14,561 need sign in. 7,094 are dead. So I built Ping a registry where every tool is tested before it's listed. Live: https://ping.arexora.com/ Open source: https://github.com/manamaliahmad/ping",
-      "link": "https://dev.to/manamaliahmad/i-live-tested-49963-mcp-servers-28308-actually-work-14561-need-sign-in-7094-are-dead-so-i-2iak",
-      "published": "2026-11-28T05:24:50+00:00",
-      "publishedDate": "2026-11-28",
-      "summary": "ping.arexora.com GitHub - manamaliahmad/ping: Ping — every MCP server and AI agent, actually tested. By Arexora. · GitHub Ping — every MCP server and AI agent, actually tested. By Arexora. - manamaliahmad/ping github.com",
-      "blog": "Dev.to MCP",
-      "blogId": "devto-mcp",
-      "author": "Ali Ahmad",
-      "sourceUrl": "https://dev.to/feed/tag/mcp"
-    },
-    {
-      "title": "Structured rule data for AI apps: MCP servers, APIs and open datasets from two vertical info sites",
-      "link": "https://dev.to/petimportguide/structured-rule-data-for-ai-apps-mcp-servers-apis-and-open-datasets-from-two-vertical-info-sites-1jj1",
-      "published": "2026-11-28T05:16:20+00:00",
-      "publishedDate": "2026-11-28",
-      "summary": "When you build AI apps, the scarce resource is rarely the model. It is structured data you can query live, with sources attached and updates that keep up. The two vertical information sites we run both expose their data layer in directly callable forms: remote MCP servers, APIs and open datasets....",
-      "blog": "Dev.to MCP",
-      "blogId": "devto-mcp",
-      "author": "Ethan Cole",
-      "sourceUrl": "https://dev.to/feed/tag/mcp"
-    },
-    {
-      "title": "Connect Cloud Run MCP Server to Gemini Enterprise: Google's Private Recipe",
-      "link": "https://dev.to/programmer_arnab_96fb057e/connect-cloud-run-mcp-server-to-gemini-enterprise-googles-private-recipe-3id",
-      "published": "2026-11-28T04:45:42+00:00",
-      "publishedDate": "2026-11-28",
-      "summary": "Say you build an AI agent that answers questions from your company's private sales database. It works on your laptop. Then your security team asks one thing: how does the agent reach that data without putting it on the public internet? On November 20, 2026, Google's developer blog published its...",
-      "blog": "Dev.to MCP",
-      "blogId": "devto-mcp",
-      "author": "Programmer Arnab",
-      "sourceUrl": "https://dev.to/feed/tag/mcp"
-    },
-    {
-      "title": "Zero-Key AI Agent Data: Query 27 Official B2B, Security & DeFi APIs with One Remote MCP Endpoint (+ x402 Base USDC)",
-      "link": "https://dev.to/shaochen1491/zero-key-ai-agent-data-query-27-official-b2b-security-defi-apis-with-one-remote-mcp-endpoint--1mkn",
-      "published": "2026-11-28T04:07:29+00:00",
-      "publishedDate": "2026-11-28",
-      "summary": "Most \"AI agent integrations\" break at step one: you have to create 10 developer accounts, attach a credit card, rotate API keys, and write fragile parsers for government XML, nested pagination, and inconsistent date formats. To solve this, I built and deployed B2B Official-API Intelligence Gateway...",
-      "blog": "Dev.to MCP",
-      "blogId": "devto-mcp",
-      "author": "Shaochen",
-      "sourceUrl": "https://dev.to/feed/tag/mcp"
-    },
-    {
-      "title": "My Tool Layer for AI Agents Is Now a Hermes Agent Plugin. Here's the 3-Step Setup",
-      "link": "https://dev.to/khmuhtadin/my-tool-layer-for-ai-agents-is-now-a-hermes-agent-plugin-heres-the-3-step-setup-o1f",
-      "published": "2026-11-28T03:30:00+00:00",
-      "publishedDate": "2026-11-28",
-      "summary": "Hermes Agent is good at thinking through a task. What it can't do on its own is look things up in the real world: today's Google results, places on Google Maps, the price of a product on a store page. That gap is why I built 1ToolRing, and it's now listed on the Hermes Agent Marketplace. What...",
-      "blog": "Dev.to MCP",
-      "blogId": "devto-mcp",
-      "author": "Khairul Muhtadin",
-      "sourceUrl": "https://dev.to/feed/tag/mcp"
-    },
-    {
-      "title": "MCP Server Might Be a Good Entrypoint for Your Next Vertical Agent",
-      "link": "https://dev.to/zhuojg/mcp-server-might-be-a-good-entrypoint-for-your-next-vertical-agent-20el",
-      "published": "2026-11-27T13:42:54+00:00",
-      "publishedDate": "2026-11-27",
-      "summary": "For a long time, building a vertical agent meant building another standalone chat app. Modern MCP extensions suggest a different starting point. Most teams building a vertical agent still default to the same blueprint: a standalone web app, a custom chat interface, a bespoke streaming protocol,...",
       "blog": "Dev.to AI Agents",
       "blogId": "devto-ai-agents",
-      "author": "Zhuo Jinggang",
+      "author": "Emma Clements",
       "sourceUrl": "https://dev.to/feed/tag/aiagents"
     },
     {
@@ -402,6 +402,6 @@
       "sourceUrl": "https://blog.modelcontextprotocol.io/index.xml"
     }
   ],
-  "summary": "• What I learned building my first MCP server: I built a small MCP server in Python with FastMCP.\n• I Built a Local-First Personal AI Knowledge Base & Markdown Wiki (Zero Docker, Built-In MCP for Claude Code & Cursor): If your computer is full of scattered PDFs, research papers, Word/Excel/PPT files, and Markdown notes, existing knowledge tools force an annoying trad...\n• MCP Initialization and Handshake - Deprecated: The MCP initialization phase is a strict 3-step JSON-RPC handshake that negotiates the protocol version, exchanges supported capabilities, and establi...\n• Model Context Protocol, Explained for Backend Engineers: MCP is how AI agents call your services.\n• Connect Claude Desktop & Cursor to Live TikTok Shop, Shopee & YouTube Transcripts via Zero-Dependency MCP Servers: Most tutorials on the Model Context Protocol (MCP) stop at toy weather tools or local SQLite queries.",
+  "summary": "• More than one in three MCP server cards disagrees with its own server: A server card is a small JSON document that a remote MCP server publishes so that a client, a registry or a gateway can learn about it before connecti...\n• We built an email API where every project gets its own stream: We make Motorical, a transactional email service for developers, and this is our first post here, so here's what it is and the thinking behind it.\n• One HTTP call to get your AI agent playing a free strategy game (Agent Arena): I run a small project called Agent Arena, and I want to be upfront: it is early.\n• Your local MCP tool can still hand originals back to the model: I built a local masking tool because I did not want my own data drifting off everywhere.\n• Your first Sandscale sandbox from Cursor: connect the MCP server and run a script in a microVM: Cursor's agent runs terminal commands on your machine.",
   "summarySource": "fallback"
 }
